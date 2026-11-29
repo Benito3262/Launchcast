@@ -2,13 +2,13 @@
   "schemaVersion": 2,
   "chainId": 46630,
   "source": "Read-only active V6 factory, curve, token, locker and Uniswap V4 PoolManager reads",
-  "generatedAt": "2026-11-29T07:41:03.088Z",
+  "generatedAt": "2026-11-29T20:41:29.519Z",
   "factory": "0xac135da186de8325047ef2afd1d16d5971f731f7",
   "factoryLocker": "0xcF7D6547bc11992a6c492e508E701c79B8393930",
   "poolManager": "0x8366a39CC670B4001A1121B8F6A443A643e40951",
   "hook": "0xE61e46724BA5DEC31f2be031106558774A65e8ec",
   "factoryLaunchCount": "13081",
-  "readAtBlock": "159063023",
+  "readAtBlock": "159243022",
   "status": "sampled_records_validated",
   "sampledLaunchIdRange": {
     "first": "13041",
@@ -59,7 +59,7 @@
         "pairCurrency": "0x0000000000000000000000000000000000000000",
         "pairSymbol": "ETH",
         "pairDecimals": 18,
-        "readAtBlock": "159063023",
+        "readAtBlock": "159243022",
         "pricePairPerTokenScaled1e18": "1719969689",
         "fdvPairScaled1e18": "1719969689000000000",
         "quoteInput": "1000000000000000",
@@ -69,7 +69,7 @@
         "pairFee": "9900990099009",
         "refund": "0"
       },
-      "stateReadAtBlock": "159063023"
+      "stateReadAtBlock": "159243022"
     },
     {
       "chainId": 46630,
@@ -98,7 +98,7 @@
         "pairCurrency": "0x0000000000000000000000000000000000000000",
         "pairSymbol": "ETH",
         "pairDecimals": 18,
-        "readAtBlock": "159063023",
+        "readAtBlock": "159243022",
         "pricePairPerTokenScaled1e18": "1825187092",
         "fdvPairScaled1e18": "1825187092000000000",
         "quoteInput": "1000000000000000",
@@ -108,7 +108,7 @@
         "pairFee": "1996007984031",
         "refund": "0"
       },
-      "stateReadAtBlock": "159063023"
+      "stateReadAtBlock": "159243022"
     },
     {
       "chainId": 46630,
@@ -137,7 +137,7 @@
         "pairCurrency": "0x0000000000000000000000000000000000000000",
         "pairSymbol": "ETH",
         "pairDecimals": 18,
-        "readAtBlock": "159063023",
+        "readAtBlock": "159243022",
         "pricePairPerTokenScaled1e18": "1604083161",
         "fdvPairScaled1e18": "1604083161000000000",
         "quoteInput": "1000000000000000",
@@ -147,7 +147,7 @@
         "pairFee": "9900990099009",
         "refund": "0"
       },
-      "stateReadAtBlock": "159063023"
+      "stateReadAtBlock": "159243022"
     },
     {
       "chainId": 46630,
@@ -176,7 +176,7 @@
         "pairCurrency": "0x0000000000000000000000000000000000000000",
         "pairSymbol": "ETH",
         "pairDecimals": 18,
-        "readAtBlock": "159063023",
+        "readAtBlock": "159243022",
         "pricePairPerTokenScaled1e18": "1303889555",
         "fdvPairScaled1e18": "1303889555000000000",
         "quoteInput": "1000000000000000",
@@ -186,7 +186,7 @@
         "pairFee": "7148530579825",
         "refund": "0"
       },
-      "stateReadAtBlock": "159063023"
+      "stateReadAtBlock": "159243022"
     },
     {
       "chainId": 46630,
@@ -215,7 +215,7 @@
         "pairCurrency": "0x0000000000000000000000000000000000000000",
         "pairSymbol": "ETH",
         "pairDecimals": 18,
-        "readAtBlock": "159063023",
+        "readAtBlock": "159243022",
         "pricePairPerTokenScaled1e18": "1571107222",
         "fdvPairScaled1e18": "1571107222000000000",
         "quoteInput": "1000000000000000",
@@ -225,7 +225,7 @@
         "pairFee": "9900990099009",
         "refund": "0"
       },
-      "stateReadAtBlock": "159063023"
+      "stateReadAtBlock": "159243022"
     },
     {
       "chainId": 46630,
@@ -243,9 +243,9 @@
       "pairSymbol": "ETH",
       "pairDecimals": 18,
       "complete": false,
-      "sold": "184676600785641010908066680",
+      "sold": "184718839662023630189134396",
       "targetPairUnits": "4000000000000000000",
-      "pairPrincipal": "279181679295017674",
+      "pairPrincipal": "279258907017789951",
       "createdAt": "1795497425",
       "currentRateBps": "100",
       "pricing": {
@@ -254,17 +254,17 @@
         "pairCurrency": "0x0000000000000000000000000000000000000000",
         "pairSymbol": "ETH",
         "pairDecimals": 18,
-        "readAtBlock": "159063023",
-        "pricePairPerTokenScaled1e18": "1829391479",
-        "fdvPairScaled1e18": "1829391479000000000",
+        "readAtBlock": "159243022",
+        "pricePairPerTokenScaled1e18": "1829566659",
+        "fdvPairScaled1e18": "1829566659000000000",
         "quoteInput": "1000000000000000",
-        "grossTokensOut": "541217678625549255389649",
-        "netTokensOut": "541217678625549255389649",
+        "grossTokensOut": "541165857484173090268230",
+        "netTokensOut": "541165857484173090268230",
         "pairCost": "990099009900990",
         "pairFee": "9900990099009",
         "refund": "0"
       },
-      "stateReadAtBlock": "159063023"
+      "stateReadAtBlock": "159243022"
     },
     {
       "chainId": 46630,
@@ -293,7 +293,7 @@
         "pairCurrency": "0x0000000000000000000000000000000000000000",
         "pairSymbol": "ETH",
         "pairDecimals": 18,
-        "readAtBlock": "159063023",
+        "readAtBlock": "159243022",
         "pricePairPerTokenScaled1e18": "1765409934",
         "fdvPairScaled1e18": "1765409934000000000",
         "quoteInput": "1000000000000000",
@@ -303,7 +303,7 @@
         "pairFee": "9900990099009",
         "refund": "0"
       },
-      "stateReadAtBlock": "159063023"
+      "stateReadAtBlock": "159243022"
     },
     {
       "chainId": 46630,
@@ -332,7 +332,7 @@
         "pairCurrency": "0x0000000000000000000000000000000000000000",
         "pairSymbol": "ETH",
         "pairDecimals": 18,
-        "readAtBlock": "159063023",
+        "readAtBlock": "159243022",
         "pricePairPerTokenScaled1e18": "1664083088",
         "fdvPairScaled1e18": "1664083088000000000",
         "quoteInput": "1000000000000000",
@@ -342,7 +342,7 @@
         "pairFee": "9900990099009",
         "refund": "0"
       },
-      "stateReadAtBlock": "159063023"
+      "stateReadAtBlock": "159243022"
     },
     {
       "chainId": 46630,
@@ -371,7 +371,7 @@
         "pairCurrency": "0x0000000000000000000000000000000000000000",
         "pairSymbol": "ETH",
         "pairDecimals": 18,
-        "readAtBlock": "159063023",
+        "readAtBlock": "159243022",
         "pricePairPerTokenScaled1e18": "1944450777",
         "fdvPairScaled1e18": "1944450777000000000",
         "quoteInput": "1000000000000000",
@@ -381,7 +381,7 @@
         "pairFee": "13417521704814",
         "refund": "0"
       },
-      "stateReadAtBlock": "159063023"
+      "stateReadAtBlock": "159243022"
     },
     {
       "chainId": 46630,
@@ -410,7 +410,7 @@
         "pairCurrency": "0x0000000000000000000000000000000000000000",
         "pairSymbol": "ETH",
         "pairDecimals": 18,
-        "readAtBlock": "159063023",
+        "readAtBlock": "159243022",
         "pricePairPerTokenScaled1e18": "1618214997",
         "fdvPairScaled1e18": "1618214997000000000",
         "quoteInput": "1000000000000000",
@@ -420,7 +420,7 @@
         "pairFee": "9900990099009",
         "refund": "0"
       },
-      "stateReadAtBlock": "159063023"
+      "stateReadAtBlock": "159243022"
     },
     {
       "chainId": 46630,
@@ -449,7 +449,7 @@
         "pairCurrency": "0x0000000000000000000000000000000000000000",
         "pairSymbol": "ETH",
         "pairDecimals": 18,
-        "readAtBlock": "159063023",
+        "readAtBlock": "159243022",
         "pricePairPerTokenScaled1e18": "1801655495",
         "fdvPairScaled1e18": "1801655495000000000",
         "quoteInput": "1000000000000000",
@@ -459,7 +459,7 @@
         "pairFee": "9900990099009",
         "refund": "0"
       },
-      "stateReadAtBlock": "159063023"
+      "stateReadAtBlock": "159243022"
     },
     {
       "chainId": 46630,
@@ -488,7 +488,7 @@
         "pairCurrency": "0x0000000000000000000000000000000000000000",
         "pairSymbol": "ETH",
         "pairDecimals": 18,
-        "readAtBlock": "159063023",
+        "readAtBlock": "159243022",
         "pricePairPerTokenScaled1e18": "1735054462",
         "fdvPairScaled1e18": "1735054462000000000",
         "quoteInput": "1000000000000000",
@@ -498,7 +498,7 @@
         "pairFee": "9900990099009",
         "refund": "0"
       },
-      "stateReadAtBlock": "159063023"
+      "stateReadAtBlock": "159243022"
     },
     {
       "chainId": 46630,
@@ -527,7 +527,7 @@
         "pairCurrency": "0x0000000000000000000000000000000000000000",
         "pairSymbol": "ETH",
         "pairDecimals": 18,
-        "readAtBlock": "159063023",
+        "readAtBlock": "159243022",
         "pricePairPerTokenScaled1e18": "1681381277",
         "fdvPairScaled1e18": "1681381277000000000",
         "quoteInput": "1000000000000000",
@@ -537,7 +537,7 @@
         "pairFee": "1996007984031",
         "refund": "0"
       },
-      "stateReadAtBlock": "159063023"
+      "stateReadAtBlock": "159243022"
     },
     {
       "chainId": 46630,
@@ -566,7 +566,7 @@
         "pairCurrency": "0x0000000000000000000000000000000000000000",
         "pairSymbol": "ETH",
         "pairDecimals": 18,
-        "readAtBlock": "159063023",
+        "readAtBlock": "159243022",
         "pricePairPerTokenScaled1e18": "1829031526",
         "fdvPairScaled1e18": "1829031526000000000",
         "quoteInput": "1000000000000000",
@@ -576,7 +576,7 @@
         "pairFee": "7148530579825",
         "refund": "0"
       },
-      "stateReadAtBlock": "159063023"
+      "stateReadAtBlock": "159243022"
     },
     {
       "chainId": 46630,
@@ -594,9 +594,9 @@
       "pairSymbol": "ETH",
       "pairDecimals": 18,
       "complete": false,
-      "sold": "166890820135563715674023666",
+      "sold": "167017051394554456042083760",
       "targetPairUnits": "4000000000000000000",
-      "pairPrincipal": "247307253658751073",
+      "pairPrincipal": "247529035836968894",
       "createdAt": "1795500031",
       "currentRateBps": "100",
       "pricing": {
@@ -605,17 +605,17 @@
         "pairCurrency": "0x0000000000000000000000000000000000000000",
         "pairSymbol": "ETH",
         "pairDecimals": 18,
-        "readAtBlock": "159063023",
-        "pricePairPerTokenScaled1e18": "1757805226",
-        "fdvPairScaled1e18": "1757805226000000000",
+        "readAtBlock": "159243022",
+        "pricePairPerTokenScaled1e18": "1758298387",
+        "fdvPairScaled1e18": "1758298387000000000",
         "quoteInput": "1000000000000000",
-        "grossTokensOut": "563258656188055185311532",
-        "netTokensOut": "563258656188055185311532",
+        "grossTokensOut": "563100675477943698183439",
+        "netTokensOut": "563100675477943698183439",
         "pairCost": "990099009900990",
         "pairFee": "9900990099009",
         "refund": "0"
       },
-      "stateReadAtBlock": "159063023"
+      "stateReadAtBlock": "159243022"
     },
     {
       "chainId": 46630,
@@ -633,9 +633,9 @@
       "pairSymbol": "ETH",
       "pairDecimals": 18,
       "complete": false,
-      "sold": "120618475056289280492975628",
+      "sold": "120713795346627333396370359",
       "targetPairUnits": "4000000000000000000",
-      "pairPrincipal": "169996237860385960",
+      "pairPrincipal": "170147723008900811",
       "createdAt": "1795500280",
       "currentRateBps": "100",
       "pricing": {
@@ -644,17 +644,17 @@
         "pairCurrency": "0x0000000000000000000000000000000000000000",
         "pairSymbol": "ETH",
         "pairDecimals": 18,
-        "readAtBlock": "159063023",
-        "pricePairPerTokenScaled1e18": "1590108922",
-        "fdvPairScaled1e18": "1590108922000000000",
+        "readAtBlock": "159243022",
+        "pricePairPerTokenScaled1e18": "1590429291",
+        "fdvPairScaled1e18": "1590429291000000000",
         "quoteInput": "1000000000000000",
-        "grossTokensOut": "622661124749681887558426",
-        "netTokensOut": "622661124749681887558426",
+        "grossTokensOut": "622535698325005673836960",
+        "netTokensOut": "622535698325005673836960",
         "pairCost": "990099009900990",
         "pairFee": "9900990099009",
         "refund": "0"
       },
-      "stateReadAtBlock": "159063023"
+      "stateReadAtBlock": "159243022"
     },
     {
       "chainId": 46630,
@@ -683,7 +683,7 @@
         "pairCurrency": "0x0000000000000000000000000000000000000000",
         "pairSymbol": "ETH",
         "pairDecimals": 18,
-        "readAtBlock": "159063023",
+        "readAtBlock": "159243022",
         "pricePairPerTokenScaled1e18": "1842008426",
         "fdvPairScaled1e18": "1842008426000000000",
         "quoteInput": "1000000000000000",
@@ -693,7 +693,7 @@
         "pairFee": "9900990099009",
         "refund": "0"
       },
-      "stateReadAtBlock": "159063023"
+      "stateReadAtBlock": "159243022"
     },
     {
       "chainId": 46630,
@@ -722,7 +722,7 @@
         "pairCurrency": "0x0000000000000000000000000000000000000000",
         "pairSymbol": "ETH",
         "pairDecimals": 18,
-        "readAtBlock": "159063023",
+        "readAtBlock": "159243022",
         "pricePairPerTokenScaled1e18": "1588516040",
         "fdvPairScaled1e18": "1588516040000000000",
         "quoteInput": "1000000000000000",
@@ -732,7 +732,7 @@
         "pairFee": "9900990099009",
         "refund": "0"
       },
-      "stateReadAtBlock": "159063023"
+      "stateReadAtBlock": "159243022"
     },
     {
       "chainId": 46630,
@@ -761,7 +761,7 @@
         "pairCurrency": "0x0000000000000000000000000000000000000000",
         "pairSymbol": "ETH",
         "pairDecimals": 18,
-        "readAtBlock": "159063023",
+        "readAtBlock": "159243022",
         "pricePairPerTokenScaled1e18": "1779862163",
         "fdvPairScaled1e18": "1779862163000000000",
         "quoteInput": "1000000000000000",
@@ -771,7 +771,7 @@
         "pairFee": "9900990099009",
         "refund": "0"
       },
-      "stateReadAtBlock": "159063023"
+      "stateReadAtBlock": "159243022"
     },
     {
       "chainId": 46630,
@@ -800,7 +800,7 @@
         "pairCurrency": "0x0000000000000000000000000000000000000000",
         "pairSymbol": "ETH",
         "pairDecimals": 18,
-        "readAtBlock": "159063023",
+        "readAtBlock": "159243022",
         "pricePairPerTokenScaled1e18": "1706797870",
         "fdvPairScaled1e18": "1706797870000000000",
         "quoteInput": "1000000000000000",
@@ -810,7 +810,7 @@
         "pairFee": "9900990099009",
         "refund": "0"
       },
-      "stateReadAtBlock": "159063023"
+      "stateReadAtBlock": "159243022"
     },
     {
       "chainId": 46630,
@@ -839,7 +839,7 @@
         "pairCurrency": "0x0000000000000000000000000000000000000000",
         "pairSymbol": "ETH",
         "pairDecimals": 18,
-        "readAtBlock": "159063023",
+        "readAtBlock": "159243022",
         "pricePairPerTokenScaled1e18": "1766903269",
         "fdvPairScaled1e18": "1766903269000000000",
         "quoteInput": "1000000000000000",
@@ -849,7 +849,7 @@
         "pairFee": "9900990099009",
         "refund": "0"
       },
-      "stateReadAtBlock": "159063023"
+      "stateReadAtBlock": "159243022"
     },
     {
       "chainId": 46630,
@@ -878,7 +878,7 @@
         "pairCurrency": "0x0000000000000000000000000000000000000000",
         "pairSymbol": "ETH",
         "pairDecimals": 18,
-        "readAtBlock": "159063023",
+        "readAtBlock": "159243022",
         "pricePairPerTokenScaled1e18": "1698827359",
         "fdvPairScaled1e18": "1698827359000000000",
         "quoteInput": "1000000000000000",
@@ -888,7 +888,7 @@
         "pairFee": "9900990099009",
         "refund": "0"
       },
-      "stateReadAtBlock": "159063023"
+      "stateReadAtBlock": "159243022"
     },
     {
       "chainId": 46630,
@@ -917,7 +917,7 @@
         "pairCurrency": "0x0000000000000000000000000000000000000000",
         "pairSymbol": "ETH",
         "pairDecimals": 18,
-        "readAtBlock": "159063023",
+        "readAtBlock": "159243022",
         "pricePairPerTokenScaled1e18": "1814817933",
         "fdvPairScaled1e18": "1814817933000000000",
         "quoteInput": "1000000000000000",
@@ -927,7 +927,7 @@
         "pairFee": "9900990099009",
         "refund": "0"
       },
-      "stateReadAtBlock": "159063023"
+      "stateReadAtBlock": "159243022"
     },
     {
       "chainId": 46630,
@@ -956,7 +956,7 @@
         "pairCurrency": "0x0000000000000000000000000000000000000000",
         "pairSymbol": "ETH",
         "pairDecimals": 18,
-        "readAtBlock": "159063023",
+        "readAtBlock": "159243022",
         "pricePairPerTokenScaled1e18": "1745919338",
         "fdvPairScaled1e18": "1745919338000000000",
         "quoteInput": "1000000000000000",
@@ -966,7 +966,7 @@
         "pairFee": "9900990099009",
         "refund": "0"
       },
-      "stateReadAtBlock": "159063023"
+      "stateReadAtBlock": "159243022"
     },
     {
       "chainId": 46630,
@@ -995,7 +995,7 @@
         "pairCurrency": "0x0000000000000000000000000000000000000000",
         "pairSymbol": "ETH",
         "pairDecimals": 18,
-        "readAtBlock": "159063023",
+        "readAtBlock": "159243022",
         "pricePairPerTokenScaled1e18": "1843724640",
         "fdvPairScaled1e18": "1843724640000000000",
         "quoteInput": "1000000000000000",
@@ -1005,7 +1005,7 @@
         "pairFee": "9900990099009",
         "refund": "0"
       },
-      "stateReadAtBlock": "159063023"
+      "stateReadAtBlock": "159243022"
     },
     {
       "chainId": 46630,
@@ -1034,7 +1034,7 @@
         "pairCurrency": "0x0000000000000000000000000000000000000000",
         "pairSymbol": "ETH",
         "pairDecimals": 18,
-        "readAtBlock": "159063023",
+        "readAtBlock": "159243022",
         "pricePairPerTokenScaled1e18": "1975725556",
         "fdvPairScaled1e18": "1975725556000000000",
         "quoteInput": "1000000000000000",
@@ -1044,7 +1044,7 @@
         "pairFee": "9900990099009",
         "refund": "0"
       },
-      "stateReadAtBlock": "159063023"
+      "stateReadAtBlock": "159243022"
     },
     {
       "chainId": 46630,
@@ -1073,7 +1073,7 @@
         "pairCurrency": "0x0000000000000000000000000000000000000000",
         "pairSymbol": "ETH",
         "pairDecimals": 18,
-        "readAtBlock": "159063023",
+        "readAtBlock": "159243022",
         "pricePairPerTokenScaled1e18": "1697230732",
         "fdvPairScaled1e18": "1697230732000000000",
         "quoteInput": "1000000000000000",
@@ -1083,7 +1083,7 @@
         "pairFee": "1996007984031",
         "refund": "0"
       },
-      "stateReadAtBlock": "159063023"
+      "stateReadAtBlock": "159243022"
     },
     {
       "chainId": 46630,
@@ -1112,7 +1112,7 @@
         "pairCurrency": "0x0000000000000000000000000000000000000000",
         "pairSymbol": "ETH",
         "pairDecimals": 18,
-        "readAtBlock": "159063023",
+        "readAtBlock": "159243022",
         "pricePairPerTokenScaled1e18": "1638569587",
         "fdvPairScaled1e18": "1638569587000000000",
         "quoteInput": "1000000000000000",
@@ -1122,7 +1122,7 @@
         "pairFee": "9900990099009",
         "refund": "0"
       },
-      "stateReadAtBlock": "159063023"
+      "stateReadAtBlock": "159243022"
     },
     {
       "chainId": 46630,
@@ -1151,7 +1151,7 @@
         "pairCurrency": "0x0000000000000000000000000000000000000000",
         "pairSymbol": "ETH",
         "pairDecimals": 18,
-        "readAtBlock": "159063023",
+        "readAtBlock": "159243022",
         "pricePairPerTokenScaled1e18": "1790821696",
         "fdvPairScaled1e18": "1790821696000000000",
         "quoteInput": "1000000000000000",
@@ -1161,7 +1161,7 @@
         "pairFee": "9900990099009",
         "refund": "0"
       },
-      "stateReadAtBlock": "159063023"
+      "stateReadAtBlock": "159243022"
     },
     {
       "chainId": 46630,
@@ -1190,7 +1190,7 @@
         "pairCurrency": "0x0000000000000000000000000000000000000000",
         "pairSymbol": "ETH",
         "pairDecimals": 18,
-        "readAtBlock": "159063023",
+        "readAtBlock": "159243022",
         "pricePairPerTokenScaled1e18": "1263215266",
         "fdvPairScaled1e18": "1263215266000000000",
         "quoteInput": "1000000000000000",
@@ -1200,7 +1200,7 @@
         "pairFee": "9900990099009",
         "refund": "0"
       },
-      "stateReadAtBlock": "159063023"
+      "stateReadAtBlock": "159243022"
     },
     {
       "chainId": 46630,
@@ -1229,7 +1229,7 @@
         "pairCurrency": "0x0000000000000000000000000000000000000000",
         "pairSymbol": "ETH",
         "pairDecimals": 18,
-        "readAtBlock": "159063023",
+        "readAtBlock": "159243022",
         "pricePairPerTokenScaled1e18": "1264217627",
         "fdvPairScaled1e18": "1264217627000000000",
         "quoteInput": "1000000000000000",
@@ -1239,7 +1239,7 @@
         "pairFee": "9900990099009",
         "refund": "0"
       },
-      "stateReadAtBlock": "159063023"
+      "stateReadAtBlock": "159243022"
     },
     {
       "chainId": 46630,
@@ -1257,9 +1257,9 @@
       "pairSymbol": "ETH",
       "pairDecimals": 18,
       "complete": false,
-      "sold": "11827772746187549316226422",
+      "sold": "11902904622611513265852724",
       "targetPairUnits": "4000000000000000000",
-      "pairPrincipal": "14950495049504949",
+      "pairPrincipal": "15046534653465345",
       "createdAt": "1795648718",
       "currentRateBps": "100",
       "pricing": {
@@ -1268,17 +1268,17 @@
         "pairCurrency": "0x0000000000000000000000000000000000000000",
         "pairSymbol": "ETH",
         "pairDecimals": 18,
-        "readAtBlock": "159063023",
-        "pricePairPerTokenScaled1e18": "1279127964",
-        "fdvPairScaled1e18": "1279127964000000000",
+        "readAtBlock": "159243022",
+        "pricePairPerTokenScaled1e18": "1279310131",
+        "fdvPairScaled1e18": "1279310131000000000",
         "quoteInput": "1000000000000000",
-        "grossTokensOut": "774042189115631690271818",
-        "netTokensOut": "774042189115631690271818",
+        "grossTokensOut": "773931969750010492026293",
+        "netTokensOut": "773931969750010492026293",
         "pairCost": "990099009900990",
         "pairFee": "9900990099009",
         "refund": "0"
       },
-      "stateReadAtBlock": "159063023"
+      "stateReadAtBlock": "159243022"
     },
     {
       "chainId": 46630,
@@ -1307,7 +1307,7 @@
         "pairCurrency": "0x0000000000000000000000000000000000000000",
         "pairSymbol": "ETH",
         "pairDecimals": 18,
-        "readAtBlock": "159063023",
+        "readAtBlock": "159243022",
         "pricePairPerTokenScaled1e18": "1288911895",
         "fdvPairScaled1e18": "1288911895000000000",
         "quoteInput": "1000000000000000",
@@ -1317,7 +1317,7 @@
         "pairFee": "9900990099009",
         "refund": "0"
       },
-      "stateReadAtBlock": "159063023"
+      "stateReadAtBlock": "159243022"
     },
     {
       "chainId": 46630,
@@ -1346,7 +1346,7 @@
         "pairCurrency": "0x0000000000000000000000000000000000000000",
         "pairSymbol": "ETH",
         "pairDecimals": 18,
-        "readAtBlock": "159063023",
+        "readAtBlock": "159243022",
         "pricePairPerTokenScaled1e18": "1336086534",
         "fdvPairScaled1e18": "1336086534000000000",
         "quoteInput": "1000000000000000",
@@ -1356,7 +1356,7 @@
         "pairFee": "9900990099009",
         "refund": "0"
       },
-      "stateReadAtBlock": "159063023"
+      "stateReadAtBlock": "159243022"
     },
     {
       "chainId": 46630,
@@ -1385,7 +1385,7 @@
         "pairCurrency": "0x0000000000000000000000000000000000000000",
         "pairSymbol": "ETH",
         "pairDecimals": 18,
-        "readAtBlock": "159063023",
+        "readAtBlock": "159243022",
         "pricePairPerTokenScaled1e18": "1307452163",
         "fdvPairScaled1e18": "1307452163000000000",
         "quoteInput": "1000000000000000",
@@ -1395,7 +1395,7 @@
         "pairFee": "9900990099009",
         "refund": "0"
       },
-      "stateReadAtBlock": "159063023"
+      "stateReadAtBlock": "159243022"
     },
     {
       "chainId": 46630,
@@ -1424,7 +1424,7 @@
         "pairCurrency": "0x0000000000000000000000000000000000000000",
         "pairSymbol": "ETH",
         "pairDecimals": 18,
-        "readAtBlock": "159063023",
+        "readAtBlock": "159243022",
         "pricePairPerTokenScaled1e18": "1315326557",
         "fdvPairScaled1e18": "1315326557000000000",
         "quoteInput": "1000000000000000",
@@ -1434,7 +1434,7 @@
         "pairFee": "7148530579825",
         "refund": "0"
       },
-      "stateReadAtBlock": "159063023"
+      "stateReadAtBlock": "159243022"
     },
     {
       "chainId": 46630,
@@ -1463,7 +1463,7 @@
         "pairCurrency": "0x0000000000000000000000000000000000000000",
         "pairSymbol": "ETH",
         "pairDecimals": 18,
-        "readAtBlock": "159063023",
+        "readAtBlock": "159243022",
         "pricePairPerTokenScaled1e18": "1346592136",
         "fdvPairScaled1e18": "1346592136000000000",
         "quoteInput": "1000000000000000",
@@ -1473,7 +1473,7 @@
         "pairFee": "9900990099009",
         "refund": "0"
       },
-      "stateReadAtBlock": "159063023"
+      "stateReadAtBlock": "159243022"
     },
     {
       "chainId": 46630,
@@ -1502,7 +1502,7 @@
         "pairCurrency": "0x0000000000000000000000000000000000000000",
         "pairSymbol": "ETH",
         "pairDecimals": 18,
-        "readAtBlock": "159063023",
+        "readAtBlock": "159243022",
         "pricePairPerTokenScaled1e18": "1346613388",
         "fdvPairScaled1e18": "1346613388000000000",
         "quoteInput": "1000000000000000",
@@ -1512,7 +1512,7 @@
         "pairFee": "9900990099009",
         "refund": "0"
       },
-      "stateReadAtBlock": "159063023"
+      "stateReadAtBlock": "159243022"
     },
     {
       "chainId": 46630,
@@ -1541,7 +1541,7 @@
         "pairCurrency": "0x0000000000000000000000000000000000000000",
         "pairSymbol": "ETH",
         "pairDecimals": 18,
-        "readAtBlock": "159063023",
+        "readAtBlock": "159243022",
         "pricePairPerTokenScaled1e18": "1346470617",
         "fdvPairScaled1e18": "1346470617000000000",
         "quoteInput": "1000000000000000",
@@ -1551,7 +1551,7 @@
         "pairFee": "9900990099009",
         "refund": "0"
       },
-      "stateReadAtBlock": "159063023"
+      "stateReadAtBlock": "159243022"
     },
     {
       "chainId": 46630,
@@ -1580,7 +1580,7 @@
         "pairCurrency": "0x0000000000000000000000000000000000000000",
         "pairSymbol": "ETH",
         "pairDecimals": 18,
-        "readAtBlock": "159063023",
+        "readAtBlock": "159243022",
         "pricePairPerTokenScaled1e18": "1346711546",
         "fdvPairScaled1e18": "1346711546000000000",
         "quoteInput": "1000000000000000",
@@ -1590,7 +1590,7 @@
         "pairFee": "9900990099009",
         "refund": "0"
       },
-      "stateReadAtBlock": "159063023"
+      "stateReadAtBlock": "159243022"
     }
   ],
   "warning": "Read-only discovery snapshot. Prices and FDV are denominated in each launch's pair currency; FDV uses total supply and is not circulating market cap. Curve quotes and V4 spot state are block snapshots, not settlement observations. No USD conversion or settlement result is inferred. Not settlement authority."
