@@ -2,9 +2,9 @@
   "schemaVersion": 1,
   "chainId": 46630,
   "source": "Robinhood Chain Testnet factory curveAt reads cross-checked against token/curve getters; recent launch event logs enrich records when available",
-  "generatedAt": "2026-12-28T06:54:56.454Z",
-  "headBlock": "169793017",
-  "safeHeadBlock": "169792985",
+  "generatedAt": "2026-12-28T22:40:47.474Z",
+  "headBlock": "169981165",
+  "safeHeadBlock": "169981133",
   "coverage": "configured_factories_incremental_plus_latest_launches",
   "warning": "Only three configured factory generations are scanned; unknown/new factories may be missing. Current token/curve getter reads are snapshots at stateReadAtBlock, not historical facts. This file is discovery data only and is never settlement authority.",
   "factories": [
@@ -32,16 +32,74 @@
       "generation": "current",
       "address": "0x40f1be6faf8DAB9C143cce1a0A04c2075Fb2DF59",
       "bytecodePresent": true,
-      "onChainLaunchCount": "179242",
+      "onChainLaunchCount": "179244",
       "deploymentBlock": "115025604",
-      "observedLaunchEvents": 15037,
+      "observedLaunchEvents": 15039,
       "launchCountMatchesEventCount": null,
       "eventAuditStatus": null
     }
   ],
   "totalTokens": 36,
-  "totalLaunches": 242535,
+  "totalLaunches": 242537,
   "tokens": [
+    {
+      "chainId": 46630,
+      "generation": "current",
+      "factory": "0x40f1be6faf8DAB9C143cce1a0A04c2075Fb2DF59",
+      "launchId": "179243",
+      "token": "0xE623dc07aBe119b371B41C956f14E44E35aad279",
+      "curve": "0xE96523Cd62Ac8CB0Ae2958110D01Cc2225c39A9b",
+      "creator": "0x302816548e6a8C35863194D042C53604F3c11255",
+      "creatorFeeRecipient": "0x302816548e6a8C35863194D042C53604F3c11255",
+      "creatorVault": "0x2c5E1D0E38Cf7509c1D6B233c0e000dAE770260e",
+      "quoteCurrency": null,
+      "initialBuy": "0",
+      "initialTokensBought": "0",
+      "metadataSchemaVersion": 1,
+      "metadataDigest": "0xd79eb753019163119811fab04cfd6d0078aed95874e5feca7eb9c5c6bb8ec06e",
+      "metadataURI": "ipfs://bafybeiga22ea7ed8adefe273028a58c9f9892a815148aa22c1a073b",
+      "blockNumber": 169967793,
+      "blockHash": "0x7cd003081b52e0f948fddb2328268a7788a5f28bc79684252d884bd101663c6a",
+      "transactionHash": "0x1c6aef8ab874044c3fc11c3f474f65ec9a4b7922f127bfdef348379145d324a2",
+      "logIndex": 2,
+      "launchTimestamp": "1798493395",
+      "name": "Ghost Spark",
+      "symbol": "GSP",
+      "decimals": 18,
+      "transfersUnlocked": false,
+      "graduated": false,
+      "complete": false,
+      "stateReadAtBlock": "169981133"
+    },
+    {
+      "chainId": 46630,
+      "generation": "current",
+      "factory": "0x40f1be6faf8DAB9C143cce1a0A04c2075Fb2DF59",
+      "launchId": "179242",
+      "token": "0x34Aca2dcd719806a3f8e0D463b730A564f78B35e",
+      "curve": "0xD77D1C07902B5958Fb8880D360623378D581c6C7",
+      "creator": "0x1adFd21f222cD6B52B4558E0CC6008EF9773E094",
+      "creatorFeeRecipient": "0x1adFd21f222cD6B52B4558E0CC6008EF9773E094",
+      "creatorVault": "0xAEBc98872c0210c3BF4ac7187bE20f8009DfBbD0",
+      "quoteCurrency": null,
+      "initialBuy": "0",
+      "initialTokensBought": "0",
+      "metadataSchemaVersion": 1,
+      "metadataDigest": "0xccf5afc24c967bda9ec1a68bb4ff1e310ead9f1c6ecfd62485b31d0f6445d023",
+      "metadataURI": "ipfs://bafybeigd5c3b69377d4c6e4ee118a383ce1b685866f2a52960e82dc",
+      "blockNumber": 169964956,
+      "blockHash": "0xeb2c15e76b22e018ee81f35f32bab63b6011a31238bc61b67f945f925dbc8fc2",
+      "transactionHash": "0xa7e0f247221fb2be60c0f145f641a4b41cddaa731455fa63fec3e1b6c41288df",
+      "logIndex": 2,
+      "launchTimestamp": "1798492438",
+      "name": "Quantum Vault",
+      "symbol": "QVAULT",
+      "decimals": 18,
+      "transfersUnlocked": false,
+      "graduated": false,
+      "complete": false,
+      "stateReadAtBlock": "169981133"
+    },
     {
       "chainId": 46630,
       "generation": "current",
@@ -69,7 +127,7 @@
       "transfersUnlocked": false,
       "graduated": false,
       "complete": false,
-      "stateReadAtBlock": "169792985"
+      "stateReadAtBlock": "169981133"
     },
     {
       "chainId": 46630,
@@ -98,7 +156,7 @@
       "transfersUnlocked": false,
       "graduated": false,
       "complete": false,
-      "stateReadAtBlock": "169792985"
+      "stateReadAtBlock": "169981133"
     },
     {
       "chainId": 46630,
@@ -127,7 +185,7 @@
       "transfersUnlocked": false,
       "graduated": false,
       "complete": false,
-      "stateReadAtBlock": "169792985"
+      "stateReadAtBlock": "169981133"
     },
     {
       "chainId": 46630,
@@ -156,7 +214,7 @@
       "transfersUnlocked": false,
       "graduated": false,
       "complete": false,
-      "stateReadAtBlock": "169792985"
+      "stateReadAtBlock": "169981133"
     },
     {
       "chainId": 46630,
@@ -185,7 +243,7 @@
       "transfersUnlocked": false,
       "graduated": false,
       "complete": false,
-      "stateReadAtBlock": "169792985"
+      "stateReadAtBlock": "169981133"
     },
     {
       "chainId": 46630,
@@ -214,7 +272,7 @@
       "transfersUnlocked": false,
       "graduated": false,
       "complete": false,
-      "stateReadAtBlock": "169792985"
+      "stateReadAtBlock": "169981133"
     },
     {
       "chainId": 46630,
@@ -243,7 +301,7 @@
       "transfersUnlocked": false,
       "graduated": false,
       "complete": false,
-      "stateReadAtBlock": "169792985"
+      "stateReadAtBlock": "169981133"
     },
     {
       "chainId": 46630,
@@ -272,7 +330,7 @@
       "transfersUnlocked": false,
       "graduated": false,
       "complete": false,
-      "stateReadAtBlock": "169792985"
+      "stateReadAtBlock": "169981133"
     },
     {
       "chainId": 46630,
@@ -301,7 +359,7 @@
       "transfersUnlocked": false,
       "graduated": false,
       "complete": false,
-      "stateReadAtBlock": "169792985"
+      "stateReadAtBlock": "169981133"
     },
     {
       "chainId": 46630,
@@ -330,65 +388,7 @@
       "transfersUnlocked": false,
       "graduated": false,
       "complete": false,
-      "stateReadAtBlock": "169792985"
-    },
-    {
-      "chainId": 46630,
-      "generation": "current",
-      "factory": "0x40f1be6faf8DAB9C143cce1a0A04c2075Fb2DF59",
-      "launchId": "179231",
-      "token": "0x9E9EA12efa6ea7B09dA49e1a204cE1A5304ADB2E",
-      "curve": "0xc6A899b97E56FDc043dADB64b4b5bAA28a7bc674",
-      "creator": "0x5Ac53dE4b5445435C7394A1eC15149834F550559",
-      "creatorFeeRecipient": "0x5Ac53dE4b5445435C7394A1eC15149834F550559",
-      "creatorVault": "0xB551FA4e5d55e9C4480C9B60EB89380fCb0D3D46",
-      "quoteCurrency": null,
-      "initialBuy": "250000000000000",
-      "initialTokensBought": "150096693923392058036325",
-      "metadataSchemaVersion": 1,
-      "metadataDigest": "0xe8ad3b1086bc3227c21a3ab67f7961a2b68ab633338714d777bd6dd9fcf65234",
-      "metadataURI": "ipfs://nilam-scout",
-      "blockNumber": 167731899,
-      "blockHash": "0x8c2dd43d595051a126ed765d8a270feebf5dfc602c05b9d72e37584bfd20227b",
-      "transactionHash": "0x19a752efe06d93f192a31242edaa3cd11cca27a4af63cf52c629180851a2a267",
-      "logIndex": 4,
-      "launchTimestamp": "1797916865",
-      "name": "Nilam Scout",
-      "symbol": "NILAM",
-      "decimals": 18,
-      "transfersUnlocked": false,
-      "graduated": false,
-      "complete": false,
-      "stateReadAtBlock": "169792985"
-    },
-    {
-      "chainId": 46630,
-      "generation": "current",
-      "factory": "0x40f1be6faf8DAB9C143cce1a0A04c2075Fb2DF59",
-      "launchId": "179230",
-      "token": "0x7D8720F9604354ba8325F28B52F45912EE8Ae6B6",
-      "curve": "0x7aBF6CEe0Ea69927f114bA331bbC418bd6bDD098",
-      "creator": "0x9cee10634AA8f8e5458b83A1C882A9920A7b5690",
-      "creatorFeeRecipient": "0x9cee10634AA8f8e5458b83A1C882A9920A7b5690",
-      "creatorVault": "0xBFCd40Bf93217a5bE95843780EFA2CeeB42D864c",
-      "quoteCurrency": null,
-      "initialBuy": "0",
-      "initialTokensBought": "0",
-      "metadataSchemaVersion": 1,
-      "metadataDigest": "0x8d90d820af369bcb5d33a4c5f7d783c665782b4667aadfe46f8455113a155065",
-      "metadataURI": "ipfs://bafybeigd4508caa77dd06c38de0d85d0a2ee68ebe636c3a68a57f8b",
-      "blockNumber": 167272579,
-      "blockHash": "0xb3f5d2b5a622b62e9b476ac5ecb3d87d5461a4d3a9cbadf5d41be2e461c80a91",
-      "transactionHash": "0xfc1bc3d3cc7194aaa4dfbc62ecdb100a6b6a91a057f0e6b5ba90c9ab3feb01f3",
-      "logIndex": 2,
-      "launchTimestamp": "1797808945",
-      "name": "Sovereign Spark",
-      "symbol": "SOSPA",
-      "decimals": 18,
-      "transfersUnlocked": false,
-      "graduated": false,
-      "complete": false,
-      "stateReadAtBlock": "169792985"
+      "stateReadAtBlock": "169981133"
     },
     {
       "chainId": 46630,
@@ -417,7 +417,7 @@
       "transfersUnlocked": false,
       "graduated": false,
       "complete": false,
-      "stateReadAtBlock": "169792985"
+      "stateReadAtBlock": "169981133"
     },
     {
       "chainId": 46630,
@@ -446,7 +446,7 @@
       "transfersUnlocked": false,
       "graduated": false,
       "complete": false,
-      "stateReadAtBlock": "169792985"
+      "stateReadAtBlock": "169981133"
     },
     {
       "chainId": 46630,
@@ -475,7 +475,7 @@
       "transfersUnlocked": false,
       "graduated": false,
       "complete": false,
-      "stateReadAtBlock": "169792985"
+      "stateReadAtBlock": "169981133"
     },
     {
       "chainId": 46630,
@@ -504,7 +504,7 @@
       "transfersUnlocked": false,
       "graduated": false,
       "complete": false,
-      "stateReadAtBlock": "169792985"
+      "stateReadAtBlock": "169981133"
     },
     {
       "chainId": 46630,
@@ -533,7 +533,7 @@
       "transfersUnlocked": false,
       "graduated": false,
       "complete": false,
-      "stateReadAtBlock": "169792985"
+      "stateReadAtBlock": "169981133"
     },
     {
       "chainId": 46630,
@@ -562,7 +562,7 @@
       "transfersUnlocked": false,
       "graduated": false,
       "complete": false,
-      "stateReadAtBlock": "169792985"
+      "stateReadAtBlock": "169981133"
     },
     {
       "chainId": 46630,
@@ -591,7 +591,7 @@
       "transfersUnlocked": false,
       "graduated": false,
       "complete": false,
-      "stateReadAtBlock": "169792985"
+      "stateReadAtBlock": "169981133"
     },
     {
       "chainId": 46630,
@@ -620,7 +620,7 @@
       "transfersUnlocked": false,
       "graduated": false,
       "complete": false,
-      "stateReadAtBlock": "169792985"
+      "stateReadAtBlock": "169981133"
     },
     {
       "chainId": 46630,
@@ -649,7 +649,7 @@
       "transfersUnlocked": false,
       "graduated": false,
       "complete": false,
-      "stateReadAtBlock": "169792985"
+      "stateReadAtBlock": "169981133"
     },
     {
       "chainId": 46630,
@@ -678,7 +678,7 @@
       "transfersUnlocked": false,
       "graduated": false,
       "complete": false,
-      "stateReadAtBlock": "169792985"
+      "stateReadAtBlock": "169981133"
     },
     {
       "chainId": 46630,
@@ -707,7 +707,7 @@
       "transfersUnlocked": false,
       "graduated": false,
       "complete": false,
-      "stateReadAtBlock": "169792985"
+      "stateReadAtBlock": "169981133"
     },
     {
       "chainId": 46630,
@@ -736,7 +736,7 @@
       "transfersUnlocked": false,
       "graduated": false,
       "complete": false,
-      "stateReadAtBlock": "169792985"
+      "stateReadAtBlock": "169981133"
     },
     {
       "chainId": 46630,
@@ -765,7 +765,7 @@
       "transfersUnlocked": false,
       "graduated": false,
       "complete": false,
-      "stateReadAtBlock": "169792985"
+      "stateReadAtBlock": "169981133"
     },
     {
       "chainId": 46630,
@@ -794,7 +794,7 @@
       "transfersUnlocked": false,
       "graduated": false,
       "complete": false,
-      "stateReadAtBlock": "169792985"
+      "stateReadAtBlock": "169981133"
     },
     {
       "chainId": 46630,
@@ -823,7 +823,7 @@
       "transfersUnlocked": false,
       "graduated": false,
       "complete": false,
-      "stateReadAtBlock": "169792985"
+      "stateReadAtBlock": "169981133"
     },
     {
       "chainId": 46630,
@@ -852,7 +852,7 @@
       "transfersUnlocked": false,
       "graduated": false,
       "complete": false,
-      "stateReadAtBlock": "169792985"
+      "stateReadAtBlock": "169981133"
     },
     {
       "chainId": 46630,
@@ -881,7 +881,7 @@
       "transfersUnlocked": false,
       "graduated": false,
       "complete": false,
-      "stateReadAtBlock": "169792985"
+      "stateReadAtBlock": "169981133"
     },
     {
       "chainId": 46630,
@@ -910,7 +910,7 @@
       "transfersUnlocked": false,
       "graduated": false,
       "complete": false,
-      "stateReadAtBlock": "169792985"
+      "stateReadAtBlock": "169981133"
     },
     {
       "chainId": 46630,
@@ -939,7 +939,7 @@
       "transfersUnlocked": false,
       "graduated": false,
       "complete": false,
-      "stateReadAtBlock": "169792985"
+      "stateReadAtBlock": "169981133"
     },
     {
       "chainId": 46630,
@@ -968,7 +968,7 @@
       "transfersUnlocked": false,
       "graduated": false,
       "complete": false,
-      "stateReadAtBlock": "169792985"
+      "stateReadAtBlock": "169981133"
     },
     {
       "chainId": 46630,
@@ -997,7 +997,7 @@
       "transfersUnlocked": false,
       "graduated": false,
       "complete": false,
-      "stateReadAtBlock": "169792985"
+      "stateReadAtBlock": "169981133"
     },
     {
       "chainId": 46630,
@@ -1026,7 +1026,7 @@
       "transfersUnlocked": false,
       "graduated": false,
       "complete": false,
-      "stateReadAtBlock": "169792985"
+      "stateReadAtBlock": "169981133"
     },
     {
       "chainId": 46630,
@@ -1055,7 +1055,7 @@
       "transfersUnlocked": false,
       "graduated": false,
       "complete": false,
-      "stateReadAtBlock": "169792985"
+      "stateReadAtBlock": "169981133"
     },
     {
       "chainId": 46630,
@@ -1084,7 +1084,7 @@
       "transfersUnlocked": false,
       "graduated": false,
       "complete": false,
-      "stateReadAtBlock": "169792985"
+      "stateReadAtBlock": "169981133"
     }
   ]
 }
